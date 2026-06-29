@@ -33,6 +33,8 @@ from app.routers.checklist import router as checklist_router
 from app.routers.chatbot import router as chatbot_router
 
 
+import utils.transport
+import utils.session
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s"
